@@ -1,0 +1,1 @@
+Run from the extracted directory as described in README.md. To restore the local Git snapshot, use git clone beapas-r5.0.0.bundle restored then git -C restored checkout beapas-r5.0.0. This is an independent snapshot.

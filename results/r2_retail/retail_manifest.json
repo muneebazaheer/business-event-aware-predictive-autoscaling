@@ -1,0 +1,12 @@
+{
+  "train_sha256": "6706832db892bbae4969c19d87e07975d2543d2ba7d7d4756360654785de5a3d",
+  "eval_sha256": "1b118840664280c6b88bffc84c80ee1f54c05d911e354b7599e5da10995e960e",
+  "rows_train": 4500000,
+  "rows_eval": 350000,
+  "fit_end": "2024-06-11",
+  "global_ratio": 1.351701515428153,
+  "fit_eligible_product_days": 185852,
+  "stores": 898,
+  "series": 50000,
+  "assumptions": "06:00-21:59 uncensored sales; normal nonholiday weekday baseline >=3 observations; event activity flag or discount <0.99; day-level metadata assumed available; not advance publication proof; not causal uplift or HTTP demand."
+}

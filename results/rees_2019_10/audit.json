@@ -1,0 +1,17 @@
+{
+  "sha256": "d87b1124a003151592e722996c6295aba2d286626c5db624c49d749877478c23",
+  "rows": 4102283,
+  "by_type": {
+    "view": 1862164,
+    "cart": 1232385,
+    "remove_from_cart": 762110,
+    "purchase": 245624
+  },
+  "first": "2019-10-01 00:00:00+00:00",
+  "last": "2019-10-31 23:59:54+00:00",
+  "bad_timestamps": 0,
+  "outside_month": 0,
+  "empty_minutes": 6,
+  "max_count": 594,
+  "median_count": 96.0
+}

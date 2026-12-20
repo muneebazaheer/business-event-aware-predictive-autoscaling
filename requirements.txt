@@ -1,0 +1,11 @@
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+simpy==4.1.2
+lightgbm==4.7.0
+scikit-learn==1.8.0
+PyYAML==6.0.3
+matplotlib==3.10.8
+pytest==9.2.0
+# Optional for rebuilding the retail input from the original Parquet files
+pyarrow>=16

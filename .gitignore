@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+*.so
+.pytest_cache/
+generated/
+R4_reviewer_response.md
+models/phase1_smoke/
+models/phase1_100/*
+!models/phase1_100/model_metadata.yaml
+!models/phase1_100/phase1_metrics.json
