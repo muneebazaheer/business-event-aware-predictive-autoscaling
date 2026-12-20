@@ -2,7 +2,7 @@
 
 ## Reproduction package · beapas-r5.0.0
 
-This is a self-contained snapshot of the simulator source, fitted archetype baseline, experiment drivers and analysis inputs for the R5 revision. No overlay or GitHub checkout is needed. The Git tag is local to the included bundle. It does not claim a public release or publication. The code uses a CPU queue simulation. No live cluster is contacted.
+This is a self-contained snapshot of the simulator source, fitted archetype baseline, experiment drivers and analysis inputs for the R5 version. No overlay or GitHub checkout is needed. The Git tag is local to the included bundle. It does not claim a public release or publication. The code uses a CPU queue simulation. No live cluster is contacted.
 
 ### Run from a fresh extraction
 
